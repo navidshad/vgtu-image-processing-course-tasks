@@ -2,6 +2,7 @@ opencv-python
 numpy
 matplotlib
 plotly
+scikit-image
 ipywidgets
 notebook
 scipy
